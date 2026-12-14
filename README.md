@@ -1,5 +1,10 @@
 # Daily LeetCode until New Year
 
-My Java solutions to the LeetCode daily problem, one a day.
+My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCode is [larktempledev](https://leetcode.com/u/larktempledev/).
 
+- [Day 1, 2301 Match Substring After Replacement](day-01-2301-match-substring-after-replacement/Solution.java)
+- [Day 2, 2295 Replace Elements in an Array](day-02-2295-replace-elements-in-an-array/Solution.java)
+- [Day 3, 3983 Subsequence After One Replacement](day-03-3983-subsequence-after-one-replacement/Solution.java)
+- [Day 4, 3732 Maximum Product of Three Elements After One Replacement](day-04-3732-maximum-product-of-three-elements-after-one-replacement/Solution.java)
+- [Day 5, 1844 Replace All Digits with Characters](day-05-1844-replace-all-digits-with-characters/Solution.java)
 - [Day 6, 2088 Count Fertile Pyramids in a Land](day-06-2088-count-fertile-pyramids-in-a-land/Solution.java)
