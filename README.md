@@ -7,4 +7,4 @@ My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCo
 - [Day 3, 3983 Subsequence After One Replacement](day-03-3983-subsequence-after-one-replacement/Solution.java)
 - [Day 4, 3732 Maximum Product of Three Elements After One Replacement](day-04-3732-maximum-product-of-three-elements-after-one-replacement/Solution.java)
 - [Day 5, 1844 Replace All Digits with Characters](day-05-1844-replace-all-digits-with-characters/Solution.java)
-- [Day 6, 2088 Count Fertile Pyramids in a Land](day-06-2088-count-fertile-pyramids-in-a-land/Solution.java)
+- [Day 6, 2088 Count Fertile Pyramids in a Land](day-06-2088-count-fertile-pyramids-in-a-land/Solution.java), [simplified](day-06-2088-count-fertile-pyramids-in-a-land/Simplified.java)
