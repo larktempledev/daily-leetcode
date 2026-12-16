@@ -9,4 +9,4 @@ My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCo
 - [Day 5, 1844 Replace All Digits with Characters](day-05-1844-replace-all-digits-with-characters/Solution.java)
 - [Day 6, 2088 Count Fertile Pyramids in a Land](day-06-2088-count-fertile-pyramids-in-a-land/Solution.java), [simplified](day-06-2088-count-fertile-pyramids-in-a-land/Simplified.java)
 - [Day 7, 1992 Find All Groups of Farmland](day-07-1992-find-all-groups-of-farmland/Solution.java)
-- [Day 8, 3738 Longest Non-Decreasing Subarray After Replacing at Most One Element](day-08-3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/Solution.java)
+- [Day 8, 3738 Longest Non-Decreasing Subarray After Replacing at Most One Element](day-08-3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/Solution.java), [editorial idea](day-08-3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/EditorialIdea.java)
