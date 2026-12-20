@@ -29,8 +29,6 @@ class Solution {
                 int localMin = min.pop();
                 int leftBoundaryMin = min.isEmpty() ? -1 : min.peek();
                 int len = (localMin - leftBoundaryMin) * (n - localMin);
-                // diff = max - min
-                // add all max and substract all min
                 res -= (long)nums[localMin] * len;
             }
         while(!max.isEmpty()) {
