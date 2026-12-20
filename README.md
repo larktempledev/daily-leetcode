@@ -13,3 +13,4 @@ My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCo
 - [Day 9, 3872 Longest Arithmetic Sequence After Changing At Most One Element](day-09-3872-longest-arithmetic-sequence-after-changing-at-most-one-element/Solution.java)
 - [Day 10, 3500 Minimum Cost to Divide Array Into Subarrays](day-10-3500-minimum-cost-to-divide-array-into-subarrays/Solution.java)
 - [Day 11, 1961 Check If String Is a Prefix of Array](day-11-1961-check-if-string-is-a-prefix-of-array/Solution.java)
+- [Day 12, 2104 Sum of Subarray Ranges](day-12-2104-sum-of-subarray-ranges/Solution.java), [monotonic stack](day-12-2104-sum-of-subarray-ranges/MonotonicStack.java), [simplified](day-12-2104-sum-of-subarray-ranges/Simplified.java)
