@@ -26,11 +26,11 @@ class Solution {
             res += nums[max.peek()] - nums[min.peek()];
         }
         while(!min.isEmpty()) {
-                int localMin = min.pop();
-                int leftBoundaryMin = min.isEmpty() ? -1 : min.peek();
-                int len = (localMin - leftBoundaryMin) * (n - localMin);
-                res -= (long)nums[localMin] * len;
-            }
+            int localMin = min.pop();
+            int leftBoundaryMin = min.isEmpty() ? -1 : min.peek();
+            int len = (localMin - leftBoundaryMin) * (n - localMin);
+            res -= (long)nums[localMin] * len;
+        }
         while(!max.isEmpty()) {
             int localMax = max.pop();
             int leftBoundaryMax = max.isEmpty() ? -1 : max.peek();
