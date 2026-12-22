@@ -15,3 +15,4 @@ My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCo
 - [Day 11, 1961 Check If String Is a Prefix of Array](day-11-1961-check-if-string-is-a-prefix-of-array/Solution.java)
 - [Day 12, 2104 Sum of Subarray Ranges](day-12-2104-sum-of-subarray-ranges/Solution.java), [monotonic stack](day-12-2104-sum-of-subarray-ranges/MonotonicStack.java), [simplified](day-12-2104-sum-of-subarray-ranges/Simplified.java)
 - [Day 13, 2060 Check if an Original String Exists Given Two Encoded Strings (editorial)](day-13-2060-check-if-an-original-string-exists-given-two-encoded-strings/Editorial.java)
+- [Day 14, 3545 Minimum Deletions for At Most K Distinct Characters](day-14-3545-minimum-deletions-for-at-most-k-distinct-characters/Solution.java)
