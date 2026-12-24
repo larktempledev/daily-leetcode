@@ -17,3 +17,4 @@ My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCo
 - [Day 13, 2060 Check if an Original String Exists Given Two Encoded Strings (editorial)](day-13-2060-check-if-an-original-string-exists-given-two-encoded-strings/Editorial.java)
 - [Day 14, 3545 Minimum Deletions for At Most K Distinct Characters](day-14-3545-minimum-deletions-for-at-most-k-distinct-characters/Solution.java)
 - [Day 15, 2262 Total Appeal of A String (editorial)](day-15-2262-total-appeal-of-a-string/Editorial.java)
+- [Day 16, 319 Bulb Switcher](day-16-319-bulb-switcher/Solution.java)
