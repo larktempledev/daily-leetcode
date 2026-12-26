@@ -19,3 +19,4 @@ My Java solutions to the LeetCode daily problem, one a day. My profile on LeetCo
 - [Day 15, 2262 Total Appeal of A String (editorial)](day-15-2262-total-appeal-of-a-string/Editorial.java)
 - [Day 16, 319 Bulb Switcher](day-16-319-bulb-switcher/Solution.java)
 - [Day 17, 672 Bulb Switcher II](day-17-672-bulb-switcher-ii/Corrected.java), [as submitted](day-17-672-bulb-switcher-ii/AsSubmitted.java)
+- [Day 18, 3842 Toggle Light Bulbs](day-18-3842-toggle-light-bulbs/Optimized.java), [first version](day-18-3842-toggle-light-bulbs/FirstVersion.java)
